@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');:root{--bg:#0b0b0a;--panel:#11110f;--gold:#c5a36a;--cream:#eee9df;--muted:#8b8983}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.announcement{text-align:center;background:#c5a36a;color:#14120e;font-size:9px;letter-spacing:2px;padding:10px}.nav{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff15;background:#0b0b0a}.logo{font:500 27px 'Playfair Display',serif;letter-spacing:7px}.logo span{font:10px sans-serif;vertical-align:top;letter-spacing:0}.nav nav{display:flex;gap:34px}.nav nav a,.bag,.nav>a:not(.logo){font-size:10px;letter-spacing:2px}.bag{background:none;color:var(--cream);border:1px solid #ffffff35;padding:12px 18px;cursor:pointer}.hero{min-height:690px;position:relative;overflow:hidden;padding:145px 9% 80px;background:linear-gradient(90deg,#080807 0%,#080807ed 40%,#08080745 100%),url('/images/hero.svg') center/cover}.hero-copy{position:relative;z-index:1;max-width:650px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:500 clamp(48px,7vw,88px)/1.08 'Playfair Display',serif;letter-spacing:-2px;margin:25px 0}.hero h1 i,.intro h2 i,.section-head h2 i,.manifesto h2 i{color:var(--gold);font-weight:400}.hero-sub{color:#aaa;max-width:440px;line-height:1.9;font-size:14px;margin-bottom:35px}.gold-button{display:inline-block;background:var(--gold);color:#17140e;border:0;padding:17px 23px;font-size:10px;letter-spacing:1.5px;font-weight:700;cursor:pointer}.gold-button span{margin-left:25px}.hero-foot{position:absolute;bottom:28px;left:9%;right:9%;display:flex;justify-content:space-between;color:#8b8983;font-size:9px;letter-spacing:2px}.intro{text-align:center;padding:120px 20px 105px;max-width:760px;margin:auto}.intro h2,.manifesto h2{font:400 clamp(38px,5vw,60px)/1.2 'Playfair Display',serif;margin:25px 0}.intro>p:last-child,.manifesto>p:last-child{color:var(--muted);line-height:1.9;max-width:520px;margin:0 auto}.collection{padding:75px 7% 120px;background:#10100e}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:40px}.section-head h2{font:400 48px 'Playfair Display',serif;margin:12px 0}.section-head>span{font-size:9px;letter-spacing:2px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 22px}.card{min-width:0}.card-image{display:block;position:relative;background:#171715;overflow:hidden;aspect-ratio:4/4.8}.card-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s;filter:saturate(.8)}.card-image:hover img{transform:scale(1.04)}.card-image>span{position:absolute;top:15px;left:15px;font-size:10px;color:#fff;background:#0008;padding:7px}.card-meta{display:flex;justify-content:space-between;gap:12px;padding:18px 0 12px}.card-meta small{color:var(--gold);letter-spacing:2px;font-size:10px}.card-meta h3{font:400 20px 'Playfair Display',serif;margin:7px 0}.card-meta p{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px;margin:0}.card-meta strong{font-size:12px;color:var(--gold);white-space:nowrap}.card-actions{display:flex;justify-content:space-between;border-top:1px solid #ffffff20;padding-top:14px}.card-actions a,.card-actions button{font-size:9px;letter-spacing:1.4px;background:none;border:0;color:var(--cream);cursor:pointer}.card-actions button{color:var(--gold)}.manifesto{text-align:center;padding:130px 20px}.manifesto h2{font-size:clamp(40px,6vw,68px)}footer{border-top:1px solid #ffffff20;padding:55px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p,footer small{font-size:9px;letter-spacing:2px;color:var(--muted)}footer div{display:flex;gap:25px;font-size:10px;letter-spacing:2px}.detail{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);gap:9%;padding:75px 8% 110px;max-width:1450px;margin:auto}.gallery-main{position:relative;aspect-ratio:1/1.05;background:#171715}.gallery-main img{width:100%;height:100%;object-fit:cover}.gallery-main span{position:absolute;bottom:15px;right:15px;background:#0009;padding:8px;font-size:10px;letter-spacing:2px}.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}.thumbs button{border:1px solid transparent;padding:0;background:#171715;aspect-ratio:1;cursor:pointer}.thumbs button.selected{border-color:var(--gold)}.thumbs img{width:100%;height:100%;object-fit:cover}.detail-copy{padding-top:35px}.detail-copy h1{font:400 clamp(38px,4vw,58px)/1.15 'Playfair Display',serif;margin:20px 0}.detail-price{display:block;color:var(--gold);font-size:18px;margin-bottom:30px}.detail-copy>p:not(.eyebrow):not(.fine){color:#aaa;line-height:1.9}.specs{border-top:1px solid #ffffff25;border-bottom:1px solid #ffffff25;padding:20px 0;margin:30px 0}.specs h3{font-size:10px;letter-spacing:2px;color:var(--gold)}.specs p{font-size:12px;color:#aaa;line-height:1.7}.fine{color:#777;font-size:10px;line-height:1.7;margin-top:20px}.back{display:block;color:var(--gold);font-size:10px;letter-spacing:2px;margin-top:35px}.overlay{position:fixed;inset:0;background:#000b;z-index:10;display:flex;justify-content:flex-end}.drawer{width:min(520px,100%);height:100%;overflow:auto;background:#11110f;padding:55px 35px;position:relative}.close{position:absolute;right:25px;top:20px;background:none;border:0;color:white;font-size:30px;cursor:pointer}.drawer h2{font:400 38px 'Playfair Display',serif}.drawer h2 span{font:14px sans-serif;color:var(--muted)}.empty{color:var(--muted);padding:35px 0}.cartline{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff20;padding:20px 0}.cartline b{font:400 17px 'Playfair Display',serif}.cartline p{color:var(--gold);font-size:12px}.qty{display:flex;gap:15px;align-items:center}.qty button{background:none;color:var(--gold);border:1px solid #ffffff30;width:27px;height:27px;cursor:pointer}.total{display:flex;justify-content:space-between;border-top:1px solid #ffffff30;padding:20px 0;font-size:12px;letter-spacing:2px}.total span{color:var(--gold)}.checkout{display:grid;gap:12px}.checkout input{background:#1b1b18;border:1px solid #ffffff25;padding:15px;color:white;outline:none}.success{color:var(--gold);line-height:1.7;font-size:13px}@media(max-width:800px){.nav{padding:0 5%;height:70px}.nav nav{display:none}.hero{min-height:620px;padding:120px 7% 80px}.hero-foot{left:7%;right:7%}.grid{grid-template-columns:repeat(2,1fr);gap:32px 14px}.collection{padding:60px 5%}.section-head h2{font-size:38px}.detail{grid-template-columns:1fr;gap:35px;padding:35px 5% 75px}.detail-copy{padding-top:0}.intro{padding:85px 8%}.announcement{font-size:8px}}@media(max-width:480px){.logo{font-size:21px;letter-spacing:5px}.grid{grid-template-columns:1fr 1fr}.card-meta{display:block}.card-meta strong{display:block;margin-top:12px}.card-meta h3{font-size:17px}.card-actions{gap:8px}.card-actions a,.card-actions button{font-size:8px}.hero h1{font-size:48px}.hero-foot{font-size:7px}.section-head>span{display:none}footer{display:grid;grid-template-columns:1fr 1fr}footer .logo{grid-column:1/-1}}
+.product-video{margin:28px 0 8px;border-top:1px solid #ffffff25;padding-top:20px}.product-video h3{font-size:10px;letter-spacing:2px;color:var(--gold);margin:0 0 14px}.product-video video{display:block;width:100%;max-height:430px;background:#050505;border:1px solid #ffffff20}.card-image img{object-fit:cover}.fine{max-width:560px}
+
+
+/* VELTRON final commerce interactions */
+.purchase-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 18px}.purchase-button,.enquire-button{min-width:180px;text-align:center;display:inline-flex;align-items:center;justify-content:center}.purchase-button:hover,.enquire-button:hover,.gold-button:hover{background:#dfc18d}.product-bag-link{font-size:10px;letter-spacing:1.5px}.cartline{gap:14px}.cartline>img{width:64px;height:76px;object-fit:cover;background:#191916}.cartline-info{flex:1;min-width:0}.cartline-info strong{color:var(--gold);font-size:12px}.cartline-info b{display:block}.checkout textarea{background:#1b1b18;border:1px solid #ffffff25;padding:15px;color:white;outline:none;min-height:92px;resize:vertical;font:inherit}.toast{position:fixed;z-index:20;bottom:22px;left:50%;transform:translateX(-50%);max-width:min(560px,calc(100% - 30px));background:#1b1b18;border:1px solid #c5a36a;color:#eee9df;padding:14px 18px;display:flex;align-items:center;gap:18px;box-shadow:0 8px 30px #0008;font-size:12px}.toast button{background:none;border:0;color:var(--gold);font-size:22px;cursor:pointer}.card-actions button:hover,.card-actions a:hover{color:var(--gold)}.purchase-button{font:inherit;font-size:10px;letter-spacing:1.5px;font-weight:700}@media(max-width:480px){.purchase-actions{flex-direction:column}.purchase-actions>*{width:100%}.cartline{flex-wrap:wrap}.cartline>img{width:58px;height:68px}.drawer{padding:48px 22px}}
+
+.thank-you-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 35px 20px;
+  background: radial-gradient(ellipse at center, #282116, #0b0b0a 70%);
+}
+
+.thank-you-card {
+  width: min(650px, 100%);
+  text-align: center;
+  padding: 55px 30px;
+  border: 1px solid #c5a36a55;
+  background: #11110f;
+}
+
+.thank-you-mark {
+  width: 58px;
+  height: 58px;
+  margin: 30px auto;
+  border: 1px solid #c5a36a;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #c5a36a;
+  font-size: 27px;
+}
+
+.thank-you-card h1 {
+  font: 400 clamp(36px, 6vw, 58px)/1.2 "Playfair Display", serif;
+}
+
+.thank-you-card h1 i {
+  color: #c5a36a;
+}
+
+.thank-you-copy {
+  color: #aaa;
+  line-height: 1.9;
+}
+
+.thank-you-summary {
+  text-align: left;
+  margin: 35px 0;
+  padding: 20px;
+  border-top: 1px solid #ffffff25;
+  border-bottom: 1px solid #ffffff25;
+}
+
+.thank-you-item,
+.thank-you-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  color: #aaa;
+  font-size: 12px;
+}
+
+.thank-you-total {
+  border-top: 1px solid #ffffff25;
+  color: #c5a36a;
+  font-weight: bold;
+}
+
+.thank-you-whatsapp {
+  width: 100%;
+  cursor: pointer;
+}
+
+.thank-you-note {
+  color: #888;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.thank-you-home {
+  display: inline-block;
+  margin-top: 20px;
+  color: #c5a36a;
+  font-size: 11px;
+  letter-spacing: 2px;
+}

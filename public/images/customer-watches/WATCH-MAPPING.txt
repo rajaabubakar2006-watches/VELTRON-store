@@ -1,0 +1,64 @@
+VELTRON — CUSTOMER VIDEO IMAGE SET
+
+Each watch folder contains four enhanced still frames extracted from the corresponding uploaded video. Frames are genuine video stills with mild image enhancement only; no unseen angles or watch details have been fabricated.
+
+Watch 01: source video 1000127955.mp4
+  /images/customer-watches/watch-01/view-01.jpg
+  /images/customer-watches/watch-01/view-02.jpg
+  /images/customer-watches/watch-01/view-03.jpg
+  /images/customer-watches/watch-01/view-04.jpg
+
+Watch 02: source video 1000127953.mp4
+  /images/customer-watches/watch-02/view-01.jpg
+  /images/customer-watches/watch-02/view-02.jpg
+  /images/customer-watches/watch-02/view-03.jpg
+  /images/customer-watches/watch-02/view-04.jpg
+
+Watch 03: source video 1000127947.mp4
+  /images/customer-watches/watch-03/view-01.jpg
+  /images/customer-watches/watch-03/view-02.jpg
+  /images/customer-watches/watch-03/view-03.jpg
+  /images/customer-watches/watch-03/view-04.jpg
+
+Watch 04: source video 1000127937.mp4
+  /images/customer-watches/watch-04/view-01.jpg
+  /images/customer-watches/watch-04/view-02.jpg
+  /images/customer-watches/watch-04/view-03.jpg
+  /images/customer-watches/watch-04/view-04.jpg
+
+Watch 05: source video 1000127941.mp4
+  /images/customer-watches/watch-05/view-01.jpg
+  /images/customer-watches/watch-05/view-02.jpg
+  /images/customer-watches/watch-05/view-03.jpg
+  /images/customer-watches/watch-05/view-04.jpg
+
+Watch 06: source video 1000127939.mp4
+  /images/customer-watches/watch-06/view-01.jpg
+  /images/customer-watches/watch-06/view-02.jpg
+  /images/customer-watches/watch-06/view-03.jpg
+  /images/customer-watches/watch-06/view-04.jpg
+
+Watch 07: source video 1000127942.mp4
+  /images/customer-watches/watch-07/view-01.jpg
+  /images/customer-watches/watch-07/view-02.jpg
+  /images/customer-watches/watch-07/view-03.jpg
+  /images/customer-watches/watch-07/view-04.jpg
+
+Watch 08: source video 1000127940.mp4
+  /images/customer-watches/watch-08/view-01.jpg
+  /images/customer-watches/watch-08/view-02.jpg
+  /images/customer-watches/watch-08/view-03.jpg
+  /images/customer-watches/watch-08/view-04.jpg
+
+Watch 09: source video 1000127959.mp4
+  /images/customer-watches/watch-09/view-01.jpg
+  /images/customer-watches/watch-09/view-02.jpg
+  /images/customer-watches/watch-09/view-03.jpg
+  /images/customer-watches/watch-09/view-04.jpg
+
+Watch 10: source video 1000127963.mp4
+  /images/customer-watches/watch-10/view-01.jpg
+  /images/customer-watches/watch-10/view-02.jpg
+  /images/customer-watches/watch-10/view-03.jpg
+  /images/customer-watches/watch-10/view-04.jpg
+
